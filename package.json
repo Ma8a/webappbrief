@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "deploy": "firebase deploy"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

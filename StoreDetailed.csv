@@ -1,0 +1,172 @@
+﻿Local Stores                ,Store Number ,Grid 6 & 13 Position ,Produce Position Grid 4 ,Produce Grids 1/3/5 ,Chill Grids Position ,Entertainment,Chill Lane ,non-P
+Liverpool Princes Dock      ,5158,139,49,                   ,                     ,ENT173,,
+Woolston Manchester Rd      ,5063,125,24,                   ,                     ,ENT169,,
+Manchester Islington Wharf  ,5095,140,50,                   ,                     ,ENT172,,BAY
+Mytholmroyd                 ,4757,101,01,                    ,                     ,ENT117,,BAY
+New Mills                   ,4460,102,02,                    ,                     ,ENT119,,BAY
+Mold                        ,4269,103,03,                    ,                     ,ENT115,,BAY
+Salford Harbour             ,5049,104,04,                    ,                     ,ENT127,,BAY
+Maghull Central Square      ,5137,105,05,                    ,                     ,ENT170,,BAY
+Bramhall                    ,4163,131,51,                    ,                    ,ENT080,,BAY
+Salford Bailey Square       ,5077,106,06,                    ,                     ,ENT126,,
+Sedgley Park                ,4948,107,07,                    ,                     ,ENT128,,BAY
+Cheadle Warwick             ,4283,108,08,                    ,                     ,ENT083,,MP010
+Preston Fishergate          ,4556,109,09,                    ,                     ,ENT123,,BAY
+Preston Tag Lane            ,6558,110,10,                    ,                    ,ENT124,,MA120
+Thingwall Pensby Rd         ,6549,111,11,                    ,                    ,ENT097,,MA115
+Bebington Kings Road        ,6509,112,72,                    ,                     ,ENT075,,MA110
+Blackburn Local             ,4347,113,13,                    ,                     ,ENT077,,MA112
+Cleveleys                   ,4228,114,14,                    ,                     ,ENT086,,BAY
+Timperley                   ,4219,115,15,                    ,                     ,ENT133,,BAY
+Mosley St                   ,4143,116,16,                    ,                     ,ENT116,,MP015
+Alsager                     ,4827,117,17,                    ,                     ,ENT074,,MP008
+Stockton Heath              ,4038,118,18,                    ,                     ,ENT132,,BAY
+Overseas House              ,4074,119,19,                    ,                     ,ENT120,,MP011
+Liverpool Elliot St         ,4444,120,20,                    ,                     ,ENT105,,MA117
+Deansgate                   ,4097,121,21,                    ,                     ,ENT087,,MP006
+Littleborough               ,4862,122,22,                    ,                     ,ENT103,,MP007
+Llandudno                   ,4229,123,23,                    ,                     ,ENT107,,BAY
+Ellesmere Port PFS          ,0192,124,                        ,                    ,                     ,ENT148,,
+Manchester Oldham Street               ,5195,141,?,                      ,                     ,ENT158,,
+Salford PFS                 ,0231,126,                        ,                    ,                     ,ENT162,,
+Wrexham PFS                 ,0160,127,                        ,                    ,                     ,ENT168,,
+Chester PPS                 ,0139,128,                        ,                    ,                     ,ENT144,,
+Manchester Station Approach ,4596,129,68,                    ,                     ,ENT113,,BAY
+Chester Watergate           ,4389,130,26,                    ,                     ,ENT085,,BAY
+Lytham Clifton Loc          ,4343,132,28,                    ,                     ,ENT109,,MP003
+Horwich                     ,4897,133,29,                    ,                     ,ENT099,,MP018
+Manchester Greengate        ,6203,134,30,                    ,                     ,ENT112,,MA119
+Stockport Station GC Square ,6202,135,31,                    ,                     ,ENT131,,BAY
+Liverpool Castle St Loc     ,4060,136,46,                    ,                     ,ENT082,,MP004
+Liverpool Loc               ,4039,137,47,                    ,                     ,ENT106,,MP005
+Liverpool Allerton          ,6265,138,48,                    ,                     ,ENT104,,BAY
+Hartford Chester            ,4549,158,27,                    ,                     ,ENT095,,BAY
+Boothstown                  ,4196,159,61,                    ,                     ,ENT079,,BAY
+Lymm Cross                  ,4454,160,53,                    ,                     ,ENT108,,MP022
+Flixton                     ,6135,161,54,                    ,                     ,ENT091,,MA113
+Birkdale Liverpool Rd       ,4353,162,55,                    ,                     ,ENT076,,MA111
+Carlisle Stanwix            ,4924,163,56,                    ,                     ,ENT081,,MP020
+Manchester Cross St         ,4989,164,57,                    ,                     ,ENT110,,MA124
+Hale Ashley                 ,4940,165,58,                    ,                     ,ENT094,,MP014
+Nations House               ,4120,166,59,                    ,                     ,ENT118,,MA123
+St Helens Millfield Rd      ,4551,167,60,                    ,                     ,ENT130,,BAY
+Windermere Main Road Local  ,4232,168,52,                    ,                     ,ENT135,,MA122
+Lancaster Penny St          ,4241,169,62,                    ,                     ,ENT102,,BAY
+Knutsford                   ,4401,170,63,                    ,                     ,ENT101,,MP021
+Romiley                     ,4899,171,64,                    ,                     ,ENT125,,MP017
+Eccles Gilda                ,4391,172,65,                    ,                     ,ENT089,,BAY
+Holmes Chapel               ,4532,173,66,                    ,                     ,ENT098,,MA116
+Southport Bispham Rd        ,4140,174,67,                    ,                     ,ENT129,,BAY
+Eccleston New Mills         ,4654,175,25,                    ,                     ,ENT090,,MA203
+Greasby Frankby Rd          ,4327,176,69,                    ,                     ,ENT093,,MA114
+Withington                  ,4983,177,70,                    ,                     ,ENT136,,MP012
+Heswall                     ,4891,178,71,                    ,                     ,ENT096,,BAY
+Bolton Darwen Road          ,6125,180,73,                    ,                     ,ENT078,,BAY
+Frodsham Eddisbury Sq       ,4189,181,74,                    ,                     ,ENT092,,BAY
+Chester Faulkner Street     ,4252,182,75,                    ,                     ,ENT084,,BAY
+Southport MEOLS COP         ,2401,                     ,                        ,01,01,ENT174,MC266,
+BLACKPOOL TALBOT            ,2319,                     ,                        ,72,02,ENT006,MC349/50,
+ELLESMERE PORT              ,0744,                     ,                        ,10,03,ENT022,MC036,
+ASHTON MOSS                 ,2054,                     ,                        ,35,04,ENT002,MC030,
+NORTHWICH                   ,0762,                     ,                        ,12,05,ENT043,MC048,
+WREXHAM                     ,0890,                     ,                        ,28,06,ENT065,MC043,
+NEWCASTLE                   ,2169,                     ,                        ,57,07,ENT042,MC042,
+ALTRINCHAM                  ,0723,                     ,                        ,08,08,ENT001,MC019,
+CROSBY                      ,0841,                     ,                        ,20,09,ENT017,MC063/64,
+SHOREHEAD                   ,0793,                     ,                        ,16,10,ENT054,MC053,
+KEIGHLEY                    ,0847,                     ,                        ,22,11,ENT030,MC052,
+MORECAMBE                   ,2247,                     ,                        ,65,12,ENT039,MC011,
+DENTON                      ,0886,                     ,                        ,27,13,ENT020,MC026,
+BURNLEY                     ,2848,                     ,                        ,77,14,ENT009,MC015,
+HALIFAX                     ,0778,                     ,                        ,15,15,ENT027,MC051,
+FALLOWFIELD                 ,2014,                     ,                        ,31,16,ENT023,MC056,
+RED BANK RD                 ,0844,                     ,                        ,21,17,ENT048,MC267,
+LEEK                        ,2281,                     ,                        ,66,18,ENT033,MC054,
+OLDHAM                      ,2063,                     ,                        ,36,19,ENT044,MC264,
+NANTWICH                    ,2170,                     ,                        ,58,20,ENT040,MC012,
+WESTHOUGHTON                ,2097,                     ,                        ,50,21,ENT060,MC025,
+RICE LANE                   ,2011,                     ,                        ,30,22,ENT050,MC262/63,
+BRIGHOUSE                   ,2021,                     ,                        ,33,23,ENT008,MC257,
+SALFORD                     ,0873,                     ,                        ,26,24,ENT053,MC003,
+CHAPELFORD                  ,2294,                     ,                        ,69,25,ENT011,MC340/41,
+GARSTANG                    ,2213,                     ,                        ,62,26,ENT025,MC062,
+CLITHEROE                   ,2101,                     ,                        ,51,27,ENT014,MC345/46,
+WIGAN                       ,0854,                     ,                        ,24,28,ENT062,MC007,
+LYTHAM                      ,2088,                     ,                        ,49,29,ENT037,MC351/52,
+COCKERMOUTH                 ,0550,                     ,                        ,02,30,ENT015,MC014,
+STOKE                       ,2113,                     ,                        ,52,31,ENT056,MC045,
+PENRITH                     ,2153,                     ,                        ,55,32,ENT046,MC254/55,
+MANCHESTER FIRST ST         ,6138,                     ,                        ,84,33,ENT111,MC342,
+PICCADILLY LOC              ,4053,                     ,                        ,79,34,ENT122,MC0676/77,
+LYMM                        ,2335,                     ,                        ,73,35,ENT036,MC686/87,
+WHITWORTH ST LOC            ,4048,                     ,                        ,78,36,ENT134,MC002,MP009
+EAGLE PARADE                ,4831,                     ,                        ,82,37,ENT088,MC678,
+MANCHESTER OXFORD RD        ,4416,                     ,                        ,81,38,ENT114,MC679,
+NESTON                      ,2161,                     ,                        ,56,39,ENT041,MC680,
+URMSTON                     ,2150,                     ,                        ,54,40,ENT058,MC018,
+PENWORTHAM BIRCH            ,5088,                     ,                        ,83,62,ENT121,MC681,
+HOYLAKE LOC                 ,4102,                     ,                        ,80,63,ENT100,MC682/83,
+FLINT                       ,2206,                     ,                        ,60,64,ENT024,MC256,
+CULCHETH                    ,2137,                     ,                        ,53,65,ENT018,MC684/85,
+SALENDINE NOOK              ,2208,                     ,                        ,61,66,ENT051,MC674/75,
+WILMSLOW                    ,0817,                     ,                        ,17,67,ENT063,MC688,
+LANCASTER                   ,0856,                     ,                        ,25,68,ENT032,MC046,
+CHESTER                     ,0721,                     ,                        ,07,69,ENT013,MC040,
+WOOLTON                     ,0834,                     ,                        ,18,70,ENT064,MC343/44,
+KENDAL                      ,2336,                     ,                        ,74,71,ENT031,MC260/61,
+MACCLESFIELD                ,0719,                     ,                        ,06,72,ENT038,MC057,
+LONGRIDGE                   ,2234,                     ,                        ,63,73,ENT035,MC338/39,
+LEIGH                       ,2304,                     ,                        ,71,74,ENT034,MC049,
+SOUTHPORT                   ,0840,                     ,                        ,19,75,ENT055,MC250/51,
+CHEADLE                     ,0772,                     ,                        ,14,76,ENT012,MC023,
+DARWEN                      ,2015,                     ,                        ,32,77,ENT019,MC347/48,
+RHYL                        ,0633,                     ,                        ,04,78,ENT049,MC038,
+HEATON PARK                 ,2288,                     ,                        ,68,79,ENT029,MC032,
+UPTON                       ,0740,                     ,                        ,09,80,ENT057,MC034,
+BIRKENHEAD                  ,0717,                     ,                        ,05,81,ENT005,MC265,
+EAST PRESCOT RD             ,0765,                     ,                        ,13,82,ENT021,MC059,
+BOLTON                      ,2835,                     ,                        ,76,83,ENT007,MC029,
+BIDDULPH                    ,2200,                     ,                        ,59,84,ENT004,MC258,
+HAZEL GROVE                 ,2051,                     ,                        ,34,85,ENT028,MC021,
+GREAT HOMER ST              ,2670,                     ,                        ,75,86,ENT026,MC259,
+CARLISLE                    ,2286,                     ,                        ,67,87,ENT010,MC252/53,
+WARRINGTON                  ,0851,                     ,                        ,23,88,ENT059,MC016,
+SALE                        ,0540,                     ,                        ,40,89,ENT052,MC028,
+COLNE                       ,2239,                     ,                        ,64,90,ENT016,MC672/73,
+PRESTON                     ,0749,                     ,                        ,11,91,ENT047,MC005,
+OSWESTRY                    ,0551,                     ,                        ,03,92,ENT045,MC039,
+WHITCHURCH                  ,2302,                     ,                        ,70,93,ENT061,MC060,
+BAMBER BRIDGE               ,0894,                     ,                        ,29,94,ENT003,MC008,
+Ashton Moss PFS             ,1054,                     ,                        ,                    ,                     ,ENT137,,
+Bamber Bridge PFS           ,0155,                     ,                        ,                    ,                     ,ENT138,,
+Biddulph PFS                ,1200,                     ,                        ,                    ,                     ,ENT139,,
+Birkenhead PFS              ,0137,                     ,                        ,                    ,                     ,ENT140,,
+Blackpool PFS               ,1319,                     ,                        ,                    ,                     ,ENT141,,
+Carlisle PFS                ,1286,                     ,                        ,                    ,                     ,ENT142,,
+Cheadle PFS                 ,0457,                     ,                        ,                    ,                     ,ENT143,,
+Colne PFS                   ,1239,                     ,                        ,                    ,                     ,ENT145,,
+Denton PFS                  ,0174,                     ,                        ,                    ,                     ,ENT146,,
+East Prescot PFS            ,0082,                     ,                        ,                    ,                     ,ENT147,,
+Great Homer PFS             ,1670,                     ,                        ,                    ,                     ,ENT149,,
+Heaton Park PFS             ,1288,                     ,                        ,                    ,                     ,ENT150,,
+Kendal PFS                  ,1336,                     ,                        ,                    ,                     ,ENT151,,
+Leek PFS                    ,1281,                     ,                        ,                    ,                     ,ENT152,,
+Leigh PFS                   ,1304,                     ,                        ,                    ,                     ,ENT153,,
+Morecambe PFS               ,1247,                     ,                        ,                    ,                     ,ENT154,,
+Nantwich PFS                ,1170,                     ,                        ,                    ,                     ,ENT155,,
+Newcastle PFS               ,1169,                     ,                        ,                    ,                     ,ENT156,,
+Northwich PFS               ,0480,                     ,                        ,                    ,                     ,ENT157,,
+Preston PFS                 ,0189,                     ,                        ,                    ,                     ,ENT159,,
+Rhyl PFS                    ,0078,                     ,                        ,                    ,                     ,ENT160,,
+Rice Lane PFS               ,1004,                     ,                        ,                    ,                     ,ENT161,,
+Stoke PFS                   ,1113,                     ,                        ,                    ,                     ,ENT163,,
+Upton PFS                   ,0199,                     ,                        ,                    ,                     ,ENT164,,
+Warrington PFS              ,0143,                     ,                        ,                    ,                     ,ENT165,,
+Westhoughton PFS            ,1097,                     ,                        ,                    ,                     ,ENT166,,
+Wigan PFS                   ,0842,                     ,                        ,                    ,                     ,ENT167,,
+WHITE ROSE,,,,,,,MC269,
+WAKEFIELD INGS,,,,,,,MC272,
+MOORTOWN,,,,,,,MC275,
+WAKEFIELD MARSH WAY,,,,,,,MC277,
+SHREWSBURY,,,,,,,MC279,
+TELFORD,,,,,,,MC281,
